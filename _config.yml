@@ -1,5 +1,6 @@
 title: "Desai Lab"
 description: "Complement System in Basic Cellular Biology and Immune Regulation"
+url: "https://desailab.org"
 remote_theme: "mmistakes/minimal-mistakes"
 minimal_mistakes_skin: "mint"  # Options: air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
 
@@ -59,6 +60,10 @@ author:
 
 include:
   - _pages
+
+exclude:
+  - guide_lab_website_maintenance.ipynb
+  - scripts/
 
 # Optional: Enable Disqus or other commenting systems
 # comments:
