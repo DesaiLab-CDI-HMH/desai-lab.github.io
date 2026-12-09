@@ -5,21 +5,21 @@ permalink: /research/
 author_profile: true
 ---
 
-We study how the complement system works within cells and at barrier sites such as the lungs and gut. Our research asks how these signals protect against invasive fungal infections and shape the immune response to colorectal cancer.
+We study how complement, a network of proteins that helps regulate immune responses, shapes the relationship between microbes and the immune system. Our work focuses on the gut and lungs, where immune cells help maintain healthy relationships with resident microbes and defend against infection.
 
-## Complement inside immune cells
+## Gut fungi and immune homeostasis
 
-Complement signals within phagocytes, the immune cells that engulf microbes, can change how those cells respond. We study how this cell-intrinsic signaling regulates myeloid cell function and how it contributes to antifungal immunity in the lungs and antitumor immunity in the gut.
+Fungi are a normal part of the gut microbiota. We ask how complement helps regulate which fungi colonize the gut and how the immune system responds to them. We also study how these interactions shape immunity in the intestine and elsewhere in the body.
 
-## Antifungal immunity
+## Pulmonary antifungal immunity
 
-We study how complement helps phagocytes clear invasive fungal infections. One focus is whether complement produced in the lungs protects against invasive pulmonary aspergillosis when phagocytes are scarce or function poorly.
+We study how complement produced in the lungs and signals within immune cells contribute to defense against invasive pulmonary aspergillosis. We ask how these responses help phagocytes, immune cells that engulf microbes, clear fungi from the lungs and how protection changes when phagocyte function is impaired.
 
-[C5a-licensed phagocytes drive sterilizing immunity during systemic fungal infection (Cell, 2023)](https://www.cell.com/cell/fulltext/S0092-8674(23)00465-8)
+[Related study on complement and systemic antifungal immunity (Cell, 2023)](https://www.cell.com/cell/fulltext/S0092-8674(23)00465-8)
 
 ## Colorectal cancer and the gut microbiota
 
-We ask how bacteria and fungi that live in the gut shape the immune environment of colorectal tumors. Our ongoing work examines how these microbes, including *Candida albicans*, influence complement-dependent responses in myeloid phagocytes.
+We investigate how signals from gut microbes influence the immune environment of colorectal tumors. Our ongoing work asks how complement signaling in myeloid immune cells responds to these microbial cues and how those responses may affect tumor growth.
 
 ## How we study these questions
 
